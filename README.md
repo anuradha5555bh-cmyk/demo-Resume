@@ -78,10 +78,10 @@ Aspiring Data Analyst and Business Analyst pursuing MCA with specialization in D
 - Business Analysis Training – Symbiosis
 - Excel Basic to Advanced Certification (15 Hours)
 - AI Applications in Excel & Claude AI Extension
-- SQL for Data Analytics *(In Progress)*
-- Power BI *(In Progress)*
-- Tableau *(In Progress)*
-- Python for Data Analysis *(In Progress)*
+- SQL for Data Analytics 
+- Power BI
+- Tableau 
+- Python for Data Analysis 
 
 ---
 

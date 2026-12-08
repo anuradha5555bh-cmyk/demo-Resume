@@ -115,7 +115,7 @@ CGPA/Percentage: 63%
 📧 Email: anuradha5555bh@gmail.com
 
 💼 LinkedIn:  
-https://www.linkedin.com/in/anuradha-bhoge392362371/
+(https://www.linkedin.com/in/anuradhabhogeofficial/ )
 
 💻 GitHub:  
 https://github.com/anuradha5555bh-cmyk
